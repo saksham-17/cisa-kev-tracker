@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-26T03:51:59.907310+00:00",
+  "source": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "catalog_version": "2026.12.23",
+  "catalog_release_date": "2026-12-23T17:48:01.4745Z",
+  "total_catalog_entries": 1867,
+  "new_entries_count": 0,
+  "first_run": false,
+  "new_entries": []
+}
